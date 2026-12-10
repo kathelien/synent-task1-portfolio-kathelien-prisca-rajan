@@ -1,0 +1,391 @@
+
+/* ==========================================
+   KATHELIEN PRISCA RAJAN - PERSONAL PORTFOLIO
+   Theme: Midnight Blue + Cyan + White
+========================================== */
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #b8cde0, #dce7f1, #c1d4e7);
+    background-attachment: fixed;
+    color: #26364a;
+    line-height: 1.7;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero {
+    padding: 75px 20px;
+    background: linear-gradient(120deg, #07182e, #123b5c, #087d9c);
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero-label {
+    color: #61d9ed;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 19px;
+    color: #65d9ed;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    color: #e0edf5;
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #19bfd9;
+    color: #07182e;
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.hero-btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 38px;
+    padding: 18px;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(7, 24, 46, 0.10);
+}
+
+nav a {
+    color: #102d50;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00a6c8;
+}
+
+/* ==========================================
+   COMMON SECTIONS
+========================================== */
+
+section {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 38px;
+    background: #ffffff;
+    border: 1px solid #dce5ef;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(15, 40, 70, 0.12);
+}
+
+section h2 {
+    color: #102d50;
+    font-size: 27px;
+    margin-bottom: 22px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #16b5d1;
+}
+
+section p {
+    color: #526174;
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+/* ==========================================
+   ABOUT ME
+========================================== */
+
+#about p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* ==========================================
+   SKILLS
+========================================== */
+
+#skills h2 {
+    margin-top: 15px;
+}
+
+#skills h2:first-child {
+    margin-top: 0;
+}
+
+#skills ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 35px;
+}
+
+#skills li {
+    background: #f0f7fb;
+    border: 1px solid #d8e9f1;
+    border-left: 4px solid #13b4d0;
+    border-radius: 9px;
+    padding: 13px 15px;
+    color: #263d56;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#skills li:hover {
+    background: #e3f5fa;
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+   PROJECTS
+========================================== */
+
+#projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+#projects > h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+.project-card {
+    background: #f7fafd;
+    border: 1px solid #dce7f0;
+    border-top: 4px solid #12b5d0;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 0;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(15, 40, 70, 0.12);
+    border-top-color: #102d50;
+}
+
+.project-card h3 {
+    color: #102d50;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    font-size: 14px;
+}
+
+.project-card strong {
+    color: #008da9;
+}
+
+.project-card ul {
+    padding-left: 20px;
+    margin: 12px 0 18px;
+}
+
+.project-card li {
+    color: #526174;
+    font-size: 14px;
+    padding: 3px 0;
+}
+
+/* ==========================================
+   AREAS OF INTEREST
+========================================== */
+
+#interests ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    list-style: none;
+    padding: 0;
+}
+
+#interests li {
+    background: #eaf6fb;
+    color: #123b5b;
+    border: 1px solid #c9e7f0;
+    border-radius: 25px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+#contact {
+    background: #102d50;
+    border: none;
+    color: white;
+}
+
+#contact h2 {
+    color: white;
+    border-bottom-color: #16b5d1;
+}
+
+#contact p {
+    color: #e1edf6;
+}
+
+#contact a {
+    color: #56d8ee;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    background: #07182e;
+    color: #c9edfa;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+    font-size: 14px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 750px) {
+
+    header.hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    section {
+        margin: 25px 15px;
+        padding: 25px;
+    }
+
+    #skills ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #projects {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 450px) {
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero h2 {
+        font-size: 16px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    #skills ul {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 18px;
+    }
+}
