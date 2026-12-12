@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="topbar">
+            <a href="#" class="logo">Task<span>Flow.</span></a>
+            <div class="profile">TF</div>
+        </header>
+
+        <main class="main-content">
+
+            <section class="welcome">
+                <p class="eyebrow">PERSONAL WORKSPACE</p>
+                <h1>Manage your day.</h1>
+                <p class="subtitle">
+                    Stay organized, focused and productive.
+                </p>
+            </section>
+
+            <section class="stats">
+                <div class="stat-card">
+                    <span>Total Tasks</span>
+                    <h2 id="totalCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Completed</span>
+                    <h2 id="completedCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span>Pending</span>
+                    <h2 id="pendingCount">0</h2>
+                </div>
+            </section>
+
+            <section class="task-section">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">YOUR TASKS</p>
+                        <h2>Task Overview</h2>
+                    </div>
+                    <span class="live-label">● LIVE LIST</span>
+                </div>
+
+                <form id="taskForm" class="task-form">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What needs to be done?"
+                        maxlength="100"
+                        autocomplete="off"
+                        required
+                    >
+                    <button type="submit">+ Add Task</button>
+                </form>
+
+                <p id="message" class="message" aria-live="polite"></p>
+
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">
+                        All
+                    </button>
+                    <button class="filter-btn" data-filter="active">
+                        Pending
+                    </button>
+                    <button class="filter-btn" data-filter="completed">
+                        Completed
+                    </button>
+                </div>
+
+                <div id="taskList" class="task-list"></div>
+
+                <div class="bottom-info">
+                    <span id="taskSummary">0 tasks in total</span>
+                    <button id="clearCompleted" class="clear-btn">
+                        Clear completed
+                    </button>
+                </div>
+
+            </section>
+
+            <footer>
+                <p>TaskFlow © 2026 | Built with focus and simplicity.</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
