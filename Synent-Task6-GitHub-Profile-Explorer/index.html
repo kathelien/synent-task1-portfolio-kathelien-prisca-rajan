@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">G</span>
+            DevExplorer
+        </a>
+        <span class="nav-label">GITHUB PROFILE ANALYTICS</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="eyebrow">DEVELOPER DISCOVERY PLATFORM</span>
+            <h1>Explore GitHub<br><span>Profiles & Repositories.</span></h1>
+            <p>Discover developers, explore their work, and understand their coding journey — all in one place.</p>
+
+            <form id="searchForm" class="search-box">
+                <span class="search-icon">⌕</span>
+                <input
+                    type="text"
+                    id="usernameInput"
+                    placeholder="Enter GitHub username..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="searchButton">Explore Profile <span>→</span></button>
+            </form>
+
+            <p class="search-hint">Try a GitHub username to get started.</p>
+        </section>
+
+        <section id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Fetching developer information...</p>
+        </section>
+
+        <section id="errorMessage" class="error-message hidden" role="alert"></section>
+
+        <section id="profileSection" class="profile-section hidden">
+
+            <div class="profile-card">
+                <div class="profile-top">
+                    <img id="avatar" src="" alt="GitHub profile avatar">
+
+                    <div class="profile-info">
+                        <h2 id="name">Developer Name</h2>
+                        <a id="profileLink" href="#" target="_blank" rel="noopener noreferrer">@username</a>
+                        <p id="bio">Developer bio</p>
+                    </div>
+
+                    <a id="githubButton" class="github-button" href="#" target="_blank" rel="noopener noreferrer">
+                        View GitHub ↗
+                    </a>
+                </div>
+
+                <div class="profile-details">
+                    <span id="location">📍 Location</span>
+                    <span id="company">🏢 Company</span>
+                    <span id="joined">📅 Joined</span>
+                </div>
+
+                <div class="stats">
+                    <div class="stat">
+                        <strong id="repos">0</strong>
+                        <span>Repositories</span>
+                    </div>
+                    <div class="stat">
+                        <strong id="followers">0</strong>
+                        <span>Followers</span>
+                    </div>
+                    <div class="stat">
+                        <strong id="following">0</strong>
+                        <span>Following</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="repositories-heading">
+                <div>
+                    <span class="eyebrow">DEVELOPER WORK</span>
+                    <h2>Public Repositories</h2>
+                </div>
+                <span id="repoCount" class="repo-count">0 repositories</span>
+            </div>
+
+            <div id="repositories" class="repositories"></div>
+
+        </section>
+
+        <footer>
+            <p>Built with HTML, CSS & JavaScript</p>
+            <p>Powered by GitHub REST API</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
